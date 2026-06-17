@@ -1,0 +1,72 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lora:ital,wght@0,400..700;1,400..700&display=swap");
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-primary-500: oklch(0.62 0.18 250);
+  --color-primary-600: oklch(0.55 0.18 250);
+  --color-danger: oklch(0.55 0.18 25);
+  --color-warning: oklch(0.55 0.18 50);
+  --color-success: oklch(0.55 0.18 150);
+  --color-info: oklch(0.55 0.18 210);
+
+  --color-background: oklch(0.21 0.006 250);
+  --color-surface: oklch(0.24 0.007 250);
+  --color-elevated: oklch(0.29 0.008 250);
+  --color-overlay: oklch(0.32 0.01 250);
+  --color-foreground: oklch(0.96 0.002 250);
+  --color-muted-foreground: oklch(0.68 0.005 250);
+  --color-border: oklch(0.3 0.008 250);
+
+  --font-inter: "Inter", system-ui, sans-serif;
+  --font-lora: "Lora", system-ui, sans-serif;
+}
+
+.light {
+  --color-background: oklch(0.99 0.002 250);
+  --color-surface: oklch(0.96 0.003 250);
+  --color-elevated: oklch(0.92 0.004 250);
+  --color-overlay: oklch(0.88 0.005 250);
+  --color-foreground: oklch(0.18 0.005 250);
+  --color-muted-foreground: oklch(0.45 0.005 250);
+  --color-border: oklch(0.88 0.005 250);
+}
+
+@layer base {
+  body {
+    @apply bg-background font-inter;
+  }
+
+  h1 {
+    @apply text-foreground font-semibold text-4xl mb-3;
+  }
+
+  h2 {
+    @apply text-2xl mb-2 text-foreground;
+  }
+
+  h3 {
+    @apply text-xl mt-4 mb-2 text-muted-foreground;
+  }
+
+  h4 {
+    @apply text-lg mt-3 mb-1 text-muted-foreground;
+  }
+
+  p {
+    @apply m-0 text-foreground;
+  }
+
+  ul {
+    @apply list-disc pl-6 mb-2 text-foreground;
+  }
+
+  ol {
+    @apply list-decimal pl-6 mb-2 text-foreground;
+  }
+
+  li {
+    @apply mb-1 text-foreground;
+  }
+}
